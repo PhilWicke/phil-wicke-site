@@ -1,5 +1,5 @@
 {
-  "citations": 1006,
+  "citations": 1019,
   "hindex": 13,
   "i10index": 15,
   "perYear": [
@@ -17,7 +17,7 @@
     },
     {
       "year": 2021,
-      "n": 186
+      "n": 187
     },
     {
       "year": 2022,
@@ -33,11 +33,11 @@
     },
     {
       "year": 2025,
-      "n": 146
+      "n": 145
     },
     {
       "year": 2026,
-      "n": 139
+      "n": 151
     }
   ],
   "papers": [
@@ -47,7 +47,7 @@
       "authors": "P Wicke, MM Bolognesi",
       "venue": "PloS one",
       "year": "2020",
-      "citations": 543,
+      "citations": 548,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qEXBDy4AAAAJ&pagesize=100&citation_for_view=qEXBDy4AAAAJ:UeHWp8X0CEIC"
     },
     {
@@ -74,7 +74,7 @@
       "authors": "S Zhang, P Wicke, LK \u015eenel, L Figueredo, A Naceri, S Haddadin, B Plank, ...",
       "venue": "Conference on Neural Information Process, 6th Robot Learning Workshop",
       "year": "2023",
-      "citations": 35,
+      "citations": 39,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qEXBDy4AAAAJ&pagesize=100&citation_for_view=qEXBDy4AAAAJ:Zph67rFs4hoC"
     },
     {
@@ -83,7 +83,7 @@
       "authors": "P Wicke, MM Bolognesi",
       "venue": "PLoS One",
       "year": "2025",
-      "citations": 33,
+      "citations": 34,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qEXBDy4AAAAJ&pagesize=100&citation_for_view=qEXBDy4AAAAJ:Wp0gIr-vW9MC"
     },
     {
@@ -101,7 +101,7 @@
       "authors": "R Ramanayake, P Wicke, V Nallur",
       "venue": "Ai & Society",
       "year": "2023",
-      "citations": 21,
+      "citations": 22,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qEXBDy4AAAAJ&pagesize=100&citation_for_view=qEXBDy4AAAAJ:LkGwnXOMwfcC"
     },
     {
@@ -177,6 +177,15 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qEXBDy4AAAAJ&pagesize=100&citation_for_view=qEXBDy4AAAAJ:d1gkVwhDpl0C"
     },
     {
+      "title": "Time course mechinterp: Analyzing the evolution of components and knowledge in large language models",
+      "id": "9ZlFYXVOiuMC",
+      "authors": "AD Hakimi, A Modarressi, P Wicke, H Sch\u00fctze",
+      "venue": "Findings of ACL",
+      "year": "2025",
+      "citations": 9,
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qEXBDy4AAAAJ&pagesize=100&citation_for_view=qEXBDy4AAAAJ:9ZlFYXVOiuMC"
+    },
+    {
       "title": "Are you not entertained? Computational storytelling with non-verbal interaction",
       "id": "WF5omc3nYNoC",
       "authors": "P Wicke, T Veale",
@@ -184,15 +193,6 @@
       "year": "2021",
       "citations": 9,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qEXBDy4AAAAJ&pagesize=100&citation_for_view=qEXBDy4AAAAJ:WF5omc3nYNoC"
-    },
-    {
-      "title": "Time course mechinterp: Analyzing the evolution of components and knowledge in large language models",
-      "id": "9ZlFYXVOiuMC",
-      "authors": "AD Hakimi, A Modarressi, P Wicke, H Sch\u00fctze",
-      "venue": "Findings of ACL",
-      "year": "2025",
-      "citations": 8,
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qEXBDy4AAAAJ&pagesize=100&citation_for_view=qEXBDy4AAAAJ:9ZlFYXVOiuMC"
     },
     {
       "title": "Covid-19 discourse on twitter: How the topics, sentiments, subjectivity, and figurative frames changed over time. Frontiers in Communication, 6, 651997",
@@ -258,6 +258,15 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qEXBDy4AAAAJ&pagesize=100&citation_for_view=qEXBDy4AAAAJ:3fE2CSJIrl8C"
     },
     {
+      "title": "An Approach for Text-to-Emoji Translation",
+      "id": "zYLM7Y9cAGgC",
+      "authors": "P Wicke, JM Cunha",
+      "venue": "ICCC'20 International Conference on Computational Creativity",
+      "year": "2020",
+      "citations": 3,
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qEXBDy4AAAAJ&pagesize=100&citation_for_view=qEXBDy4AAAAJ:zYLM7Y9cAGgC"
+    },
+    {
       "title": "Using Analogical Reasoning to Prompt LLMs for their Intuitions of Abstract Spatial Schemas",
       "id": "M3ejUd6NZC8C",
       "authors": "P Wicke, L Hirlimann, JM Cunha",
@@ -265,15 +274,6 @@
       "year": "2024",
       "citations": 2,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qEXBDy4AAAAJ&pagesize=100&citation_for_view=qEXBDy4AAAAJ:M3ejUd6NZC8C"
-    },
-    {
-      "title": "An Approach for Text-to-Emoji Translation",
-      "id": "zYLM7Y9cAGgC",
-      "authors": "P Wicke, JM Cunha",
-      "venue": "ICCC'20 International Conference on Computational Creativity",
-      "year": "2020",
-      "citations": 2,
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qEXBDy4AAAAJ&pagesize=100&citation_for_view=qEXBDy4AAAAJ:zYLM7Y9cAGgC"
     },
     {
       "title": "From Interlocutor to Cognitive Extension: Brain-Computer Interface as a Step Beyond Dialogue in Conversational AI",
@@ -420,6 +420,15 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qEXBDy4AAAAJ&pagesize=100&citation_for_view=qEXBDy4AAAAJ:2osOgNQ5qMEC"
     },
     {
+      "title": "SLAyiNG: A Diverse and Community-validated Dataset of Queer Slang",
+      "id": "R3hNpaxXUhUC",
+      "authors": "L Veloso, L Hirlimann, LM Zidar, P Wicke, V Hofmann, H Schuetze",
+      "venue": "The Fortieth Annual Conference on Neural Information Processing Systems",
+      "year": "",
+      "citations": 0,
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qEXBDy4AAAAJ&pagesize=100&citation_for_view=qEXBDy4AAAAJ:R3hNpaxXUhUC"
+    },
+    {
       "title": "Spring School",
       "id": "hFOr9nPyWt4C",
       "authors": "P Wicke",
@@ -438,6 +447,6 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qEXBDy4AAAAJ&pagesize=100&citation_for_view=qEXBDy4AAAAJ:UebtZRa9Y70C"
     }
   ],
-  "updated": "2026-11-22",
+  "updated": "2026-12-15",
   "source": "scholar"
 }
